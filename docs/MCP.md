@@ -122,9 +122,8 @@ tests, type checks, verification, and production builds regenerate it automatica
 Development edits to workspace files require re-running this command to refresh
 the bundle. No generated files belong in a commit.
 
-The local plugin manifest is version 0.2.0, submitted for review on October 15,
-2026, while 0.1.0 remains the published version; see
-[PluginReleaseAudit.md](PluginReleaseAudit.md). Its existing demo URL shows
+The local plugin manifest is version 0.2.1. For the October 15, 2026 release
+history, see [PluginReleaseAudit.md](PluginReleaseAudit.md). The existing demo URL shows
 inline cards and should be replaced with a workspace recording in the next
 submission. Test both entrypoints in a
 supported host and record launch, query, and panel use. A local bridge test does
@@ -194,9 +193,10 @@ behind trusted Railway ingress that provides caller headers.
 The portable plugin package is in `plugins/queryhost/`: `plugin.json` gives it a
 stable identity and `mcp.json` points at the Railway-hosted public endpoint.
 The package includes listing metadata, review cases, and the shared query-ring
-icon in `assets/logo.svg`, used for both the listing and composer. Keep that SVG
-identical to the canonical `public/favicon.svg`, which also supplies the site and
-documentation headers. Advance `BRAND_ICON_URL` when replacing the icon to refresh
+icon in `assets/logo.svg` and `assets/logo-dark.svg` for the listing and composer.
+Keep both backgrounds transparent so tinting preserves the ring. The site and
+documentation headers use `public/favicon.svg` with a solid background.
+Advance `BRAND_ICON_URL` when replacing the favicon to refresh
 browser caches. The public policy pages are `/privacy` and `/terms`.
 
 Keep development connections, approved packages, and public releases distinct.

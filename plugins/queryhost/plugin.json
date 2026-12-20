@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "queryhost",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Check public game-server status and compare player counts, maps, versions, and query response times with QueryHost.",
   "homepage": "https://query.host",
   "repository": "https://github.com/xIGBClutchIx/queryhost-web",
@@ -28,7 +28,9 @@
           "Compare mc.hypixel.net and play.cubecraft.net as Minecraft Java servers, including player counts and query response times."
         ],
         "logo": "./assets/logo.svg",
+        "logoDark": "./assets/logo-dark.svg",
         "composerIcon": "./assets/logo.svg",
+        "composerIconDark": "./assets/logo-dark.svg",
         "privacyPolicyURL": "https://query.host/privacy/",
         "termsOfServiceURL": "https://query.host/terms/"
       },
@@ -101,7 +103,7 @@
         }
       },
       "publication": {
-        "release_notes": "Clarify supported games, comparisons, result availability, and query timing. Update starter prompts and review cases to use a working public example. Add a query workspace for supported sidebar and conversation-panel entrypoints."
+        "release_notes": "Use transparent QueryHost icons for light and dark themes so the query ring stays visible when tinted."
       }
     }
   }
