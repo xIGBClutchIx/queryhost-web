@@ -90,6 +90,16 @@ export function HostedServicePage(): ReactNode {
         <a href={documentationHref("/public-api/")}>public API</a> on the web
         service, which has its own caller budget.
       </p>
+      <h2 id="large-replies">Large UDP replies</h2>
+      <p>
+        The hosted network drops single UDP replies larger than about 1,300
+        bytes. Source-engine games split long replies into smaller packets, so
+        they are unaffected. Rust, 7 Days to Die, and V Rising send their rules,
+        and the player list of a busy server, as one large packet. On query.host
+        those sources often report <code>timeout</code> while the server summary
+        still succeeds. The same query from your own machine with the{" "}
+        <code>queryhost</code> library returns them.
+      </p>
       <h2 id="cache">Caching</h2>
       <ul>
         <li>The direct library does not cache.</li>
